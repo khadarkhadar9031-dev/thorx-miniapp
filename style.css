@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #090912;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  padding: 18px 16px 100px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.brand {
+  font-size: 25px;
+  font-weight: 900;
+  color: #f5c451;
+  letter-spacing: 2px;
+}
+
+.online {
+  color: #62e6a7;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 27px 20px;
+  border-radius: 23px;
+  background: linear-gradient(135deg, #251735, #111b38 65%, #292014);
+  border: 1px solid #514078;
+  box-shadow: 0 10px 35px #0008;
+}
+
+.tag {
+  color: #d7b5ff;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 17px;
+}
+
+.hero h1 {
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 900;
+}
+
+.hero h1 span {
+  color: #f5c451;
+}
+
+.hero p {
+  color: #b9b6c9;
+  font-size: 13px;
+  margin: 13px 0 22px;
+}
+
+.hero button {
+  background: linear-gradient(90deg, #f5c451, #ffdf91);
+  color: #17111e;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-weight: 900;
+}
+
+.wallet {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 18px;
+  background: #151522;
+  border: 1px solid #302b45;
+  border-radius: 17px;
+}
+
+.wallet small {
+  color: #aaa5bd;
+  font-size: 10px;
+}
+
+.wallet h2 {
+  margin-top: 7px;
+  font-size: 17px;
+  color: #f5c451;
+}
+
+.wallet-icon {
+  font-size: 30px;
+}
+
+.section-title {
+  font-size: 20px;
+  margin: 28px 0 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.service {
+  padding: 17px 13px;
+  min-height: 170px;
+  border-radius: 17px;
+  border: 1px solid #39314f;
+  transition: transform .2s;
+}
+
+.service:active {
+  transform: scale(.97);
+}
+
+.diamond {
+  background: linear-gradient(145deg, #142d4a, #111522);
+}
+
+.appeal {
+  background: linear-gradient(145deg, #382044, #171323);
+}
+
+.emoji {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.service h3 {
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.service p {
+  color: #b7b2c5;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.service span {
+  display: inline-block;
+  margin-top: 15px;
+  color: #f5c451;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.panel {
+  margin-top: 25px;
+  background: #151522;
+  border: 1px solid #39314f;
+  padding: 20px;
+  border-radius: 17px;
+}
+
+.panel p {
+  color: #b7b2c5;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.hidden {
+  display: none;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 5px 16px;
+  background: #11111c;
+  border-top: 1px solid #37304a;
+}
+
+.bottom-nav button {
+  background: transparent;
+  color: #f5c451;
+  border: none;
+  font-size: 20px;
+}
+
+.bottom-nav small {
+  display: block;
+  color: #b7b2c5;
+  font-size: 10px;
+  margin-top: 4px;
+}

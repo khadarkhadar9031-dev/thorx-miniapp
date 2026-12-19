@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090912">
+<title>THORX PREMIUM STORE</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">⚡ THORX</div>
+  <div class="online">● ONLINE</div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="tag">PREMIUM GAMING SERVICES</div>
+  <h1>WELCOME TO<br><span>THORX STORE</span></h1>
+  <p>Fast service. Trusted support. Easy ordering.</p>
+  <button onclick="showSection('shop')">Explore Store ↗</button>
+</section>
+
+<section class="wallet">
+  <div>
+    <small>YOUR ACCOUNT</small>
+    <h2 id="userName">THORX MEMBER</h2>
+  </div>
+  <div class="wallet-icon">👑</div>
+</section>
+
+<h2 class="section-title">Explore Services</h2>
+<section class="grid">
+  <article class="service diamond" onclick="showSection('diamonds')">
+    <div class="emoji">💎</div>
+    <h3>Diamond Top-up</h3>
+    <p>Official top-up requests</p>
+    <span>EXPLORE →</span>
+  </article>
+  <article class="service appeal" onclick="showSection('appeal')">
+    <div class="emoji">🛡️</div>
+    <h3>Ban Appeal</h3>
+    <p>Official appeal assistance</p>
+    <span>EXPLORE →</span>
+  </article>
+</section>
+
+<section id="shop" class="panel">
+  <h2>🛍 Store</h2>
+  <p>Choose a service from the categories above.</p>
+</section>
+<section id="diamonds" class="panel hidden">
+  <h2>💎 Diamond Top-up</h2>
+  <p>Contact support for available official top-up options.</p>
+</section>
+<section id="appeal" class="panel hidden">
+  <h2>🛡️ Ban Appeal Assistance</h2>
+  <p>We help prepare legitimate appeal requests.</p>
+</section>
+</main>
+
+<nav class="bottom-nav">
+  <button onclick="showSection('shop')">🏠<small>Home</small></button>
+  <button onclick="showSection('diamonds')">💎<small>Diamonds</small></button>
+  <button onclick="showSection('appeal')">🛡️<small>Appeals</small></button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
